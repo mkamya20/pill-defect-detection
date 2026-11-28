@@ -1,0 +1,7 @@
+method,area_group,sample_n,detected,missed,recall
+Patch AE,<1%,68,26,42,0.38235294117647056
+Patch AE,1% to <5%,57,20,37,0.3508771929824561
+Patch AE,≥5%,16,11,5,0.6875
+Whole-image AE,<1%,68,10,58,0.14705882352941177
+Whole-image AE,1% to <5%,57,15,42,0.2631578947368421
+Whole-image AE,≥5%,16,5,11,0.3125

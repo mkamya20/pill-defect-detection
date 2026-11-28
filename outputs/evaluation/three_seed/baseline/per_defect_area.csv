@@ -1,0 +1,4 @@
+method,area_group,sample_n,detected,missed,recall
+ResNet-18 1-NN,<1%,68,14,54,0.20588235294117646
+ResNet-18 1-NN,1% to <5%,57,16,41,0.2807017543859649
+ResNet-18 1-NN,≥5%,16,12,4,0.75

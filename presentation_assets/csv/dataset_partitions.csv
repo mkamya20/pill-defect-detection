@@ -1,0 +1,5 @@
+partition,condition,images
+Train,Normal,214
+Validation,Normal,53
+Official test,Normal,26
+Official test,Defective,141

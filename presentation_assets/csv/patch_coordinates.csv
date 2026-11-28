@@ -1,0 +1,10 @@
+image_id,x,y,width,height,stride
+train/good/001.png,0,0,128,128,64
+train/good/001.png,64,0,128,128,64
+train/good/001.png,128,0,128,128,64
+train/good/001.png,0,64,128,128,64
+train/good/001.png,64,64,128,128,64
+train/good/001.png,128,64,128,128,64
+train/good/001.png,0,128,128,128,64
+train/good/001.png,64,128,128,128,64
+train/good/001.png,128,128,128,128,64

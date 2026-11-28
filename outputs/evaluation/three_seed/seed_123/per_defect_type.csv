@@ -1,0 +1,15 @@
+method,category,sample_n,detected,missed,recall
+Patch AE,color,25,18,7,0.72
+Patch AE,combined,17,16,1,0.9411764705882353
+Patch AE,contamination,21,3,18,0.14285714285714285
+Patch AE,crack,26,8,18,0.3076923076923077
+Patch AE,faulty_imprint,19,1,18,0.05263157894736842
+Patch AE,pill_type,9,9,0,1.0
+Patch AE,scratch,24,0,24,0.0
+Whole-image AE,color,25,3,22,0.12
+Whole-image AE,combined,17,9,8,0.5294117647058824
+Whole-image AE,contamination,21,4,17,0.19047619047619047
+Whole-image AE,crack,26,11,15,0.4230769230769231
+Whole-image AE,faulty_imprint,19,1,18,0.05263157894736842
+Whole-image AE,pill_type,9,4,5,0.4444444444444444
+Whole-image AE,scratch,24,0,24,0.0

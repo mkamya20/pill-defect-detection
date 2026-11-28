@@ -1,0 +1,38 @@
+{
+  "python": "3.12.11",
+  "torch": "2.15.0+cpu",
+  "torchvision": "0.29.2+cpu",
+  "numpy": "2.3.5",
+  "pandas": "2.3.3",
+  "sklearn": "1.7.2",
+  "pillow": "11.3.0",
+  "device": "CPU",
+  "processor": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+  "threads": 4,
+  "deterministic_algorithms": true,
+  "split_sha256": "fb993f95df5dc7fcc70f88208aa998dacd086dc32d4636a3f288d511c7419330",
+  "test_ids_sha256": "39064c215c936cfd58e914607abf994d5ad0ab86e2196816886606abc7e71241",
+  "train_images": 214,
+  "validation_images": 53,
+  "test_images": 167,
+  "normal_test_images": 26,
+  "defective_test_images": 141,
+  "image_size": 256,
+  "threshold_rule": "95th percentile on normal validation images (linear); flag score > threshold",
+  "timing": "Median, mean and p95 over batch-one test calls, after train-image warm-up; excludes shared I/O",
+  "training_seed": 2026,
+  "checkpoint_sha256": {
+    "whole_image_seed_2026.pth": "bd2ea251638b3294390347d13014993ce46baa2551c5657c726b97a882929463",
+    "patch_autoencoder_seed_2026.pth": "877cc4826470f688901e7cb89557a4de3a408c274aa6b3f26b55d04a6ee28548"
+  },
+  "patch_config": {
+    "image_size": 256,
+    "patch_size": 128,
+    "stride": 64,
+    "background_brightness": 0.08,
+    "background_spread": 0.05
+  },
+  "baseline_directory": "../baseline",
+  "score": "Mean of top 656 channel-averaged absolute pixel residuals; patch errors averaged over overlaps",
+  "pixel_ap": "Pooled over all pixels of all 167 test images"
+}

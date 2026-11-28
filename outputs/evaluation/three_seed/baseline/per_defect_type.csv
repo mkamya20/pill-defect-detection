@@ -1,0 +1,8 @@
+method,category,sample_n,detected,missed,recall
+ResNet-18 1-NN,color,25,5,20,0.2
+ResNet-18 1-NN,combined,17,7,10,0.4117647058823529
+ResNet-18 1-NN,contamination,21,5,16,0.23809523809523808
+ResNet-18 1-NN,crack,26,4,22,0.15384615384615385
+ResNet-18 1-NN,faulty_imprint,19,5,14,0.2631578947368421
+ResNet-18 1-NN,pill_type,9,9,0,1.0
+ResNet-18 1-NN,scratch,24,7,17,0.2916666666666667

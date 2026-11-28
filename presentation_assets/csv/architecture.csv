@@ -1,0 +1,15 @@
+method,stage,layer,operator,activation,in_channels,in_height,in_width,out_channels,out_height,out_width,kernel,stride,padding,dilation,groups,bias,output_padding,parameters
+Whole-image AE,Encoder,1,Conv2d,ReLU,3,256,256,32,128,128,3,2,1,1,1,True,0,896
+Whole-image AE,Encoder,2,Conv2d,ReLU,32,128,128,64,64,64,3,2,1,1,1,True,0,18496
+Whole-image AE,Encoder,3,Conv2d,ReLU,64,64,64,128,32,32,3,2,1,1,1,True,0,73856
+Whole-image AE,Encoder,4,Conv2d,ReLU,128,32,32,256,16,16,3,2,1,1,1,True,0,295168
+Whole-image AE,Decoder,1,ConvTranspose2d,ReLU,256,16,16,128,32,32,4,2,1,1,1,True,0,524416
+Whole-image AE,Decoder,2,ConvTranspose2d,ReLU,128,32,32,64,64,64,4,2,1,1,1,True,0,131136
+Whole-image AE,Decoder,3,ConvTranspose2d,ReLU,64,64,64,32,128,128,4,2,1,1,1,True,0,32800
+Whole-image AE,Decoder,4,ConvTranspose2d,Sigmoid,32,128,128,3,256,256,4,2,1,1,1,True,0,1539
+Patch AE,Encoder,1,Conv2d,ReLU,3,128,128,32,64,64,3,2,1,1,1,True,0,896
+Patch AE,Encoder,2,Conv2d,ReLU,32,64,64,64,32,32,3,2,1,1,1,True,0,18496
+Patch AE,Encoder,3,Conv2d,ReLU,64,32,32,128,16,16,3,2,1,1,1,True,0,73856
+Patch AE,Decoder,1,ConvTranspose2d,ReLU,128,16,16,64,32,32,4,2,1,1,1,True,0,131136
+Patch AE,Decoder,2,ConvTranspose2d,ReLU,64,32,32,32,64,64,4,2,1,1,1,True,0,32800
+Patch AE,Decoder,3,ConvTranspose2d,Sigmoid,32,64,64,3,128,128,4,2,1,1,1,True,0,1539

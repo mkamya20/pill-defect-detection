@@ -1,0 +1,26 @@
+figure,position,image_id,mask_id,selection
+dataset/category_gallery.png,1,test/good/000.png,,Category order in gallery. Median mask area per defect type. First normal by filename.
+dataset/category_gallery.png,2,test/color/020.png,ground_truth/color/020_mask.png,Category order in gallery. Median mask area per defect type. First normal by filename.
+dataset/category_gallery.png,3,test/combined/004.png,ground_truth/combined/004_mask.png,Category order in gallery. Median mask area per defect type. First normal by filename.
+dataset/category_gallery.png,4,test/contamination/002.png,ground_truth/contamination/002_mask.png,Category order in gallery. Median mask area per defect type. First normal by filename.
+dataset/category_gallery.png,5,test/crack/022.png,ground_truth/crack/022_mask.png,Category order in gallery. Median mask area per defect type. First normal by filename.
+dataset/category_gallery.png,6,test/faulty_imprint/013.png,ground_truth/faulty_imprint/013_mask.png,Category order in gallery. Median mask area per defect type. First normal by filename.
+dataset/category_gallery.png,7,test/pill_type/003.png,ground_truth/pill_type/003_mask.png,Category order in gallery. Median mask area per defect type. First normal by filename.
+dataset/category_gallery.png,8,test/scratch/010.png,ground_truth/scratch/010_mask.png,Category order in gallery. Median mask area per defect type. First normal by filename.
+dataset/exercise.png,1,test/good/004.png,,Left to right. Two normal images and one scratch matched by RGB thumbnails.
+dataset/exercise.png,2,test/scratch/005.png,ground_truth/scratch/005_mask.png,Left to right. Two normal images and one scratch matched by RGB thumbnails.
+dataset/exercise.png,3,test/good/012.png,,Left to right. Two normal images and one scratch matched by RGB thumbnails.
+dataset/exercise_answer.png,1,test/good/004.png,,Same photos and order as audience version.
+dataset/exercise_answer.png,2,test/scratch/005.png,ground_truth/scratch/005_mask.png,Same photos and order as audience version.
+dataset/exercise_answer.png,3,test/good/012.png,,Same photos and order as audience version.
+dataset/image_and_mask.png,1,test/crack/022.png,ground_truth/crack/022_mask.png,Same crack image as gallery.
+models/nine_patches.png,1,train/good/001.png,,First sorted normal validation ID.
+models/reconstructions.png,1,train/good/001.png,,"First, middle and last sorted normal validation IDs."
+models/reconstructions.png,2,train/good/107.png,,"First, middle and last sorted normal validation IDs."
+models/reconstructions.png,3,train/good/262.png,,"First, middle and last sorted normal validation IDs."
+evaluation/localization.png,1,test/color/019.png,ground_truth/color/019_mask.png,Median mask area within the category and three-seed decision pattern.
+evaluation/localization.png,2,test/combined/004.png,ground_truth/combined/004_mask.png,Median mask area within the category and three-seed decision pattern.
+evaluation/scratch_imprint_misses.png,1,test/scratch/010.png,ground_truth/scratch/010_mask.png,Median mask area within the category and three-seed decision pattern.
+evaluation/scratch_imprint_misses.png,2,test/faulty_imprint/018.png,ground_truth/faulty_imprint/018_mask.png,Median mask area within the category and three-seed decision pattern.
+evaluation/patch_only_detections.png,1,test/color/014.png,ground_truth/color/014_mask.png,Median mask area within the category and three-seed decision pattern.
+evaluation/patch_only_detections.png,2,test/combined/010.png,ground_truth/combined/010_mask.png,Median mask area within the category and three-seed decision pattern.
